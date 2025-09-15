@@ -1,0 +1,56 @@
+.button {
+    -fx-background-color: grey;
+    -fx-text-fill: white;
+    -fx-font-size: 20;
+    -fx-border-radius: 5;
+}
+
+.button:hover{
+    -fx-background-color: white;
+    -fx-text-fill: grey;
+}
+
+.text-area{
+    -fx-background-color: grey;
+    -fx-text-fill: black;
+    -fx-min-height: 150;
+}
+
+.label{
+    -fx-text-fill: black;
+    -fx-font-size: 20;
+}
+
+#info{
+    -fx-text-fill: black;
+}
+
+.tab-pane{
+    -fx-background-color: #A8A8A8;
+}
+
+#displayPane{
+    -fx-background-color:#989898;
+    -fx-text-fill: black
+}
+
+#title{
+    -fx-font-size: 40;
+    -fx-text-fill: yellow;
+}
+
+#status{
+    -fx-font-size: 20;
+    -fx-text-fill: white;
+    -fx-background-color: transparent;
+}
+
+#subHead{
+    -fx-font-size: 25;
+    -fx-text-fill: Yellow;
+}
+
+#info{
+    -fx-font-size: 20;
+    -fx-text-fill: White;
+}
